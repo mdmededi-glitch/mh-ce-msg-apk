@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "chatenger",
+    "slug": "chatenger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.chatenger.app",
+      "googleServicesFile": "./google-services.json"
+    },
+    "description": "Safe app for messaging "
+  }
+}
